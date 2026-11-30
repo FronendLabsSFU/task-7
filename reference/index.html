@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media query и container query</title>
+    <link rel="stylesheet" href="./css/examples.css">
+  </head>
+  <body class="demo-page">
+    <main class="demo-page__main">
+      <header class="demo-heading demo-page__heading">
+        <span class="demo-heading__eyebrow">Справка</span>
+        <h1 class="demo-heading__title">Viewport и container решают разные задачи</h1>
+      </header>
+
+      <section class="demo-section demo-page__section">
+        <h2 class="demo-section__title">Один компонент в двух контейнерах</h2>
+        <div class="demo-layout">
+          <div class="demo-slot demo-slot--wide demo-layout__item">
+            <article class="demo-card">
+              <div class="demo-card__visual">Wide</div>
+              <div class="demo-card__body">
+                <h3 class="demo-card__title">Карточка получила достаточно места</h3>
+                <p class="demo-card__text">Она становится горизонтальной из-за @container.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="demo-slot demo-slot--narrow demo-layout__item">
+            <article class="demo-card">
+              <div class="demo-card__visual">Narrow</div>
+              <div class="demo-card__body">
+                <h3 class="demo-card__title">Та же карточка в sidebar</h3>
+                <p class="demo-card__text">Viewport один, но контейнер уже.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

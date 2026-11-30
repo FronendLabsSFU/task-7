@@ -1,0 +1,160 @@
+/*
+ * Задание 7.
+ * Постройте layout в mobile-first порядке:
+ * 1) базовые правила узкой версии находятся вне @media;
+ * 2) затем добавьте не более двух @media (min-width: ...);
+ * 3) внутреннюю композицию resource-card меняйте через @container.
+ *
+ * В base.css уже находятся цвета, типографика и внешний вид компонентов.
+ * Здесь должны находиться размеры контейнера, Grid/Flexbox, отступы между
+ * областями, viewport-перестройки и container queries.
+ */
+
+/* 1. Узкая версия: примерно 320–767 px */
+
+.layout-container {
+  /* TODO: резиновая ширина и безопасные боковые отступы */
+}
+
+.site-header__inner {
+  /* TODO: brand, action и navigation */
+}
+
+.site-header__brand {
+  /* TODO */
+}
+
+.site-header__navigation {
+  /* TODO: на узком экране навигацию можно прокручивать внутри header */
+}
+
+.site-header__action {
+  /* TODO */
+}
+
+.navigation__list {
+  /* TODO */
+}
+
+.navigation__link {
+  /* TODO */
+}
+
+.brand {
+  /* TODO */
+}
+
+.hero {
+  /* TODO: базовая одно-колоночная композиция */
+}
+
+.hero__content {
+  /* TODO */
+}
+
+.hero__title {
+  /* TODO: добавьте плавный размер через clamp() */
+}
+
+.hero__description {
+  /* TODO: при желании используйте второй clamp() */
+}
+
+.hero-visual {
+  /* TODO */
+}
+
+.hero-visual__summary {
+  /* TODO: локальное наложение поверх изображения */
+}
+
+.action-group {
+  /* TODO */
+}
+
+.stats {
+  /* TODO: на узком экране две колонки */
+}
+
+.learning-layout {
+  /* TODO: одна колонка */
+}
+
+.learning-route__grid {
+  /* TODO: одна колонка */
+}
+
+.section-heading {
+  /* TODO */
+}
+
+.section-heading__title {
+  /* TODO: размер может плавно расти в ограниченном диапазоне */
+}
+
+.resource-slot {
+  /* TODO: создайте именованный inline-size container */
+}
+
+.resource-slot--featured {
+  /* TODO: если modifier используется внутри grid, займите всю строку */
+}
+
+.resource-card {
+  /* TODO: базовая узкая композиция карточки */
+}
+
+.resource-card__media {
+  /* TODO */
+}
+
+.resource-card__body {
+  /* TODO: тело карточки должно позволять прижать действие вниз */
+}
+
+.resource-card__meta {
+  /* TODO */
+}
+
+.tag-list {
+  /* TODO */
+}
+
+.resource-card__action {
+  /* TODO */
+}
+
+.learning-layout__aside {
+  /* TODO */
+}
+
+.progress-list {
+  /* TODO */
+}
+
+.principle-grid {
+  /* TODO: одна колонка */
+}
+
+.site-footer__inner {
+  /* TODO */
+}
+
+/* 2. Первая перестройка: когда содержимому хватает места для двух колонок */
+@media (min-width: 48rem) {
+  /* TODO: header в одну строку, hero в две колонки, resource-grid и principles */
+}
+
+/* 3. Вторая перестройка: main + sidebar */
+@media (min-width: 70rem) {
+  /* TODO: learning-layout становится 12-колоночной сеткой */
+}
+
+/* 4. Компонент реагирует на ширину resource-slot, а не viewport */
+@container resource (min-width: 32rem) {
+  /* TODO: горизонтальная resource-card */
+}
+
+@container resource (min-width: 48rem) {
+  /* TODO: более свободный широкий вариант */
+}
